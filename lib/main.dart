@@ -9,7 +9,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   try {
-    await dotenv.load(fileName: 'assets/env/.env');
+    await dotenv.load(fileName: 'assets/env/app.env');
 
     // debugPrint('ENV FILE LOADED SUCCESSFULLY');
 

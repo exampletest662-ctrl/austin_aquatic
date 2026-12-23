@@ -50,4 +50,4 @@ app.*.map.json
 # Environment secrets
 .env
 .env.*
-assets/env/.env
+assets/env/*.env
